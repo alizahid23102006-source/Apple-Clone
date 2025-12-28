@@ -1,0 +1,276 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.point-one{
+    display: flex;
+    justify-content: space-evenly;
+    height: 44px;
+    background-color: #e7e6e2;
+    color: black;
+    /* position: relative;
+    top: 2px; */
+}
+.foter-panel{
+   
+    display: flex;
+    justify-content: space-evenly;
+    /* align-items: center; */
+    padding: 20px;
+    height: 550px;
+    margin-top: 20px;
+    /* background-color: red; */
+    /* color: white; */
+}
+.point-two{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    gap: 20px;
+}
+.main-two{
+    background-color: black;
+    width: 100vw;
+    height: 100vh;
+}
+.logo{
+    background-image: url(./new.png);
+    width: 100vw;
+    height: 100vh;
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+    background-color: black;
+    font-weight: 5000;
+}
+#logo{
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#heading{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    /* padding-top: 15px; */
+    font-size: 60px;
+}
+.apple{
+    width: 58vw;
+    height: 120vh;
+    /* display: flex; */
+    justify-content: center;
+    /* align-items: center; */
+    margin-left: auto;
+    margin-right: auto;
+}
+.apple-logo{
+    background-image: url(./Apple-Logo-removebg-preview.png);
+    width:861px;
+    height: 450px;
+    background-size:700px;
+    background-repeat: no-repeat;
+    margin-top: 90px;
+    margin-left: 90px;
+}
+#parah{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    margin-top: 15px;
+    /* text-align: center; */
+}
+#button{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    /* border: 1px solid black;
+    border-radius: 20px; */
+    width: 20%;
+    /* margin-left: auto; */
+    /* background-color: blue;/
+    color: white; */
+    /* background-color: blue; */
+}
+#four{
+    width: 300px;
+    height: 40%;
+    border-radius: 20px;
+    /* border: 1px solid black; */
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    /* background-color: blue; */
+}
+.button-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* #five{
+    height: 20%;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 100px;
+    
+} */
+.iphone-slim{
+    background-image: url(./side\ -picture.png);
+    width: 100vw;
+    height: 100vh;
+    background-size: cover;
+}
+.box{
+    display: flex;
+    /* justify-content: center; */
+    flex-wrap: wrap;
+    background-color: white;
+    margin-left: 25px;
+}
+#dabba{
+    /* display: flex; */
+    width: 700px;
+    height: 580px;
+    background-color: rgba(228, 224, 217, 0.91);
+}
+.pic{
+    height: 547%;
+    background-image: url(./iphone.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    left: 10%;
+    /* bottom: 170px; */
+    width: 35%;
+    top: 100%;
+}
+#parah-one{
+    font-size: 19px;
+    text-align:justify;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+/* .box-two{
+     width: 700px;
+    height: 580px;
+    border: 10px solid black;
+    background-image: url();
+    background-repeat: no-repeat;
+    position: relative;
+    top: 2px;
+    left: 2px;
+    background-size: 45%;
+    background-color: black;
+} */
+ .picture{
+    /* background-image: url(./dabba.png); */
+    width: 100%;
+    height: 50px;
+    background-repeat: no-repeat;
+    position: relative;
+    bottom: 320px;
+    right: 10%;
+ }
+#heading-one{
+    font-size: 32px;
+    text-align: center;
+}
+.boxes{
+    height: 700px;
+    /* border: 5px solid black; */
+    width: 40%;
+    background-color: #e2e6e7;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* flex-wrap: wrap; */
+    /* text-align: center; */
+    padding: 20px 0px 20px 15px;
+    margin: 7px 0px 7px 0px;
+    /* position: relative; */
+    /* top: 0px; */
+    
+}
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    /* background-color: #e2e6e7; */
+    flex-wrap: wrap;
+    display: flex;
+}
+.pic-img{
+    height: 300px;
+    background-repeat: no-repeat;
+    position: relative;
+    /* background-size: cover; */
+    top: 30%;
+    left: 40px;
+    flex-wrap: wrap;
+}
+.pic-imges{
+    width: 465px;
+    height: 440px;
+    background-repeat: no-repeat;
+    position: relative;
+    top: 10%;
+    left: 0px;
+}
+img{
+    /* height: 100%; */
+    width: 100%;
+    position: relative;
+    top: 3rem;
+}
+#foxy{
+    width: 1000px;
+    position: absolute;
+    /* right: 0px; */
+    left: -90px;
+    top: 325%;
+    /* bottom: px; */
+}
+.upper{
+    position: relative;
+    top: 70%;
+    bottom: 0px;
+}
+#foxe{
+    left: 47%;
+    top: 575%;
+    width: 700px;
+    position: absolute;
+}
+#phones{
+    left:-3%;
+    top: 565%;
+    width: 700px;
+    position: absolute;
+}
+#buttom{
+    width: 100vw;
+    height: 100vh;
+    background-color: #e2e6e7;
+    font-size: 12px;
+    word-spacing: 5px;
+}
+ul>p{
+    font-size: 17px;
+    font-weight: bolder;
+    /* color: black; */
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+li{
+    list-style: none;
+    margin-top: 9px;
+
+}
+li:hover{
+    cursor: pointer;
+}
